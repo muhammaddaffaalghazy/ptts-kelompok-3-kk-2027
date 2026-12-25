@@ -1,2 +1,4 @@
-// Tempel alamat aplikasi web Apps Script di antara tanda kutip (berakhiran /exec).
-const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxAOC9AUy9RWHf7qOI_z-0kt7iruJL2BFJUAVOF3Xp99dVBtUtCALNIDZUxpgegn1d6JQ/exec';
+// Ganti URL di bawah dengan URL Web App (/exec) dari Google Apps Script kamu
+window.APP_CONFIG = {
+  SHEET_URL: "https://script.google.com/macros/s/GANTI_DENGAN_ID_DEPLOYMENT_KAMU/exec"
+};
